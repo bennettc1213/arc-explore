@@ -56,15 +56,22 @@ export const SOURCE_CATALOGUE: readonly SourceDefinition[] = [
     key: "workday", label: "Workday", kind: "internship",
     method: "employer careers search, public API; manual rollout",
     runTier: "workday-manual", runSource: "workday",
-    staleAfterHours: 24 * 365, cadence: "manual; scheduling deferred",
+    // Measured 2026-11-17 from organizations.poll_interval_sec: ~819 boards
+    // are on the cron, and 803 had backed off to the daily ceiling, almost all
+    // on HTTP 429 from Workday. Published on /live, so it says what happens,
+    // not what the cron was meant to do.
+    staleAfterHours: 24 * 365, cadence: "daily; most boards rate-limited",
   },
+  // Some of these boards sit on the 20-minute cron, but tier A has no adapter
+  // for them ("no adapter for atsType=…"), so every scheduled poll fails. Only
+  // the manual import scripts read them: "manual" is the truthful cadence.
   ...(["oracle", "taleo", "rippling", "jobvite", "recruitee", "jazzhr"] as const).map(key => ({
     key, label: { oracle: "Oracle Recruiting Cloud", taleo: "Taleo (discovered job pages)", rippling: "Rippling", jobvite: "Jobvite", recruitee: "Recruitee", jazzhr: "JazzHR" }[key],
     kind: "internship" as const, method: "employer careers data; manual connection",
-    runTier: `${key}-manual`, runSource: key, staleAfterHours: 24 * 365, cadence: "manual; scheduling deferred",
+    runTier: `${key}-manual`, runSource: key, staleAfterHours: 24 * 365, cadence: "manual",
   })),
   { key: "cfbroward", label: "Community Foundation of Broward", kind: "scholarship", method: "foundation's own scholarship page",
-    runTier: "scholarships-manual", runSource: "cfbroward", staleAfterHours: 24 * 365, cadence: "manual; scheduling deferred" },
+    runTier: "scholarships-manual", runSource: "cfbroward", staleAfterHours: 24 * 365, cadence: "manual" },
   {
     key: "usajobs",
     label: "USAJobs",
