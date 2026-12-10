@@ -99,7 +99,7 @@ Instela is ready for a controlled production launch only when all of the followi
 Give Claude Code this entire file once. Then invoke one unit with:
 
 ```text
-Run INS-001 from INSTELA_MARKET_READY_MASTER_IMPLEMENTATION_PLAN.md.
+Run INS-001 from docs/plans/INSTELA_MARKET_READY_MASTER_IMPLEMENTATION_PLAN.md.
 ```
 
 After it finishes and the exit criteria pass, continue with the next eligible ID:

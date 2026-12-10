@@ -2709,7 +2709,7 @@ reason, not an omission.
   Local `.env` and Vercel point at the **same Supabase project** (§2's sign-in
   entry: the local values were copied up to Vercel), and the word "staging"
   appears in no config or doc in the repo — only in
-  `INSTELA_MARKET_READY_MASTER_IMPLEMENTATION_PLAN.md`, which assumes one for
+  `docs/plans/INSTELA_MARKET_READY_MASTER_IMPLEMENTATION_PLAN.md`, which assumes one for
   INS-011, 023, 036 and 054. Consequences: (1) a migration or backfill run from
   a dev machine changes what the live site shows immediately, with no deploy;
   the plan's early backfills (terms, amounts, trust flags, INS-004-009) rewrite

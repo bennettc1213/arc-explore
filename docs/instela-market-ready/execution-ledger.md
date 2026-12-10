@@ -1,6 +1,6 @@
 # Instela Market-Ready Execution Ledger
 
-**Purpose:** Track every `INS-###` prompt from `INSTELA_MARKET_READY_MASTER_IMPLEMENTATION_PLAN.md` through completion.  
+**Purpose:** Track every `INS-###` prompt from `docs/plans/INSTELA_MARKET_READY_MASTER_IMPLEMENTATION_PLAN.md` through completion.
 **Updated:** 2026-10-02
 
 ## Legend

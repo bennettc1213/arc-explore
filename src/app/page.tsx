@@ -14,7 +14,7 @@ import { FreePlan, LandingFAQ, LiveMatchPreview, PreviewSkeleton, SourceNetwork,
 export const dynamic = "force-dynamic";
 
 /**
- * The landing page, ordered by the remodel plan (INSTELA_REMODEL_PLAN.md):
+ * The landing page, ordered by the remodel plan (docs/plans/INSTELA_REMODEL_PLAN.md):
  * offer and primary action, compact live proof, an interactive starting
  * point, why the results deserve attention, the free plan, then the toolkit,
  * FAQ and a final Explore CTA.

@@ -1,7 +1,7 @@
 # Instela Report Requirements Traceability
 
-**Purpose:** Map every requirement, rule, and recommendation in the source market-research report to the implementation IDs (`INS-###`) that will satisfy it, plus the current state.  
-**Source:** `INSTELA_MARKET_READY_MASTER_IMPLEMENTATION_PLAN.md` (derived from the September 21, 2026 report).  
+**Purpose:** Map every requirement, rule, and recommendation in the source market-research report to the implementation IDs (`INS-###`) that will satisfy it, plus the current state.
+**Source:** `docs/plans/INSTELA_MARKET_READY_MASTER_IMPLEMENTATION_PLAN.md` (derived from the September 21, 2026 report).
 **Updated:** 2026-09-23
 
 ## Legend

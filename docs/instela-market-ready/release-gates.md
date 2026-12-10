@@ -1,7 +1,7 @@
 # Instela Market-Ready Release Gates
 
 **Purpose:** A single reference for every phase gate and release trigger in the market-ready plan. Each gate must be `PASS` (or explicitly non-blocking and not advertised) before the next phase begins.  
-**Source:** `INSTELA_MARKET_READY_MASTER_IMPLEMENTATION_PLAN.md`
+**Source:** `docs/plans/INSTELA_MARKET_READY_MASTER_IMPLEMENTATION_PLAN.md`
 
 ---
 

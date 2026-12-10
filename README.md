@@ -7,6 +7,18 @@ the posting was still live.
 The product rule everything else follows from: **if we don't know something, we say so.**
 No guessed deadlines, no invented win probabilities, no score we can't explain.
 
+## Project layout
+
+- `src/app/` ? Next.js routes and pages; `src/components/` ? shared UI.
+- `src/lib/` ? application logic and integrations; `src/db/` ? database schema and migrations.
+- `scripts/` ? operational, maintenance, and data-import commands.
+- `data/` ? checked-in research and source data; `public/` ? static assets.
+- `extension/` ? browser extension; `output/instela-trailer/` ? trailer project and deliverables.
+- `docs/` ? feature documentation, handoffs, plans (`docs/plans/`), and briefs (`docs/briefs/`).
+- `HANDOFF.md` and `FIXES.md` ? project orientation and outstanding work.
+
+`party game/` is a separate, ignored project, not part of this app.
+
 ## Running it
 
 ```bash
